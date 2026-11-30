@@ -55,6 +55,8 @@ systems, and interpreting results.
 
 <!-- markdownlint-disable-next-line MD013 -->
 - [A Comprehensive Guide to LLM Evaluations](https://caylent.com/blog/a-comprehensive-guide-to-llm-evaluations) — A vendor-authored overview of reference-based, programmatic, human, and model-based evaluation, with guidance on judge calibration and continuous regression testing. `Article` · `Free to read`
+<!-- markdownlint-disable-next-line MD013 -->
+- [Scaling Model Evaluation at Pinterest with Ray (Part 4)](https://medium.com/pinterest-engineering/scaling-model-evaluation-at-pinterest-with-ray-part-4-4a96cd12cc11) — A production case study on combining Ray and Spark to compute recommender-system metrics alongside inference, reporting up to 32% lower end-to-end evaluation time. `Engineering article` · `Free to read`
 
 ## Metrics
 
@@ -89,6 +91,9 @@ comparing model performance.
 Research and tools for using language models as evaluators, including guidance
 on calibration, bias, and limitations.
 
+<!-- markdownlint-disable-next-line MD013 -->
+- [Building LLM Judges to Judge LLMs](https://builders.ramp.com/post/building-llm-judges-to-judge-llms) — Explains Ramp's multi-stage judge pipeline for comparing candidate code patches with engineer-reviewed references; it reports judge agreement alongside a human review check. `Article` · `Free to read`
+
 ## Human Evaluation
 
 Resources on rubric design, annotation workflows, evaluator training, quality
@@ -113,6 +118,8 @@ environments, or complete multi-step tasks.
 - [The Roadmap to Mastering AI Agent Evaluation](https://machinelearningmastery.com/the-roadmap-to-mastering-ai-agent-evaluation/) — A practical roadmap covering reasoning and action layers,
   deterministic and model-based grading, non-determinism, and production
   monitoring. `Article` · `Free to read`
+<!-- markdownlint-disable-next-line MD013 -->
+- [How Uber Evals 1 Million Agent Skill Invocations a Month](https://www.uber.com/us/en/blog/optimizing-ubers-agent-skills/) — A production account of evaluating agent skills with golden cases, real prompts, trajectory grading, author-judged examples, isolated environments, and ablation tests. `Engineering article` · `Free to read`
 <!-- markdownlint-disable-next-line MD013 -->
 - [Building Closed-Loop Evals for a Multimodal Agent at Scale](https://www.youtube.com/watch?v=31GUkCBD-Uc) — A talk by Uber engineers on designing evaluations for a multimodal food-enhancement agent, including practical pitfalls and lessons learned. `Video` · `Free to watch`
 <!-- markdownlint-disable-next-line MD013 -->
@@ -148,7 +155,8 @@ _Resources will be added here._
 Resources for testing harmful behavior, misuse resistance, robustness,
 security, and other safety properties.
 
-_Resources will be added here._
+<!-- markdownlint-disable-next-line MD013 -->
+- [Building Strong Safety Evaluations](https://www.anthropic.com/research/building-strong-safety-evaluations) — Recommendations for safety eval design, validity, generalization, preregistration, safe execution, and transparent reporting, illustrated with Anthropic examples. `Research guide` · `Free to read`
 
 ## Evaluation Frameworks and Tools
 
