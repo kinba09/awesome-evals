@@ -21,11 +21,9 @@ benchmarking, agent, reinforcement learning, and post-training terminology.
 - [Metrics](#metrics)
 - [Datasets and Benchmarks](#datasets-and-benchmarks)
 - [LLM-as-a-Judge](#llm-as-a-judge)
-- [Human Evaluation](#human-evaluation)
 - [Agent Evaluation](#agent-evaluation)
 - [Voice Evaluation](#voice-evaluation)
 - [RL Environments](#rl-environments)
-- [RAG Evaluation](#rag-evaluation)
 - [Safety and Red Teaming](#safety-and-red-teaming)
 - [Evaluation Frameworks and Tools](#evaluation-frameworks-and-tools)
 - [Research Collections](#research-collections)
@@ -93,13 +91,6 @@ on calibration, bias, and limitations.
 <!-- markdownlint-disable-next-line MD013 -->
 - [Building LLM Judges to Judge LLMs](https://builders.ramp.com/post/building-llm-judges-to-judge-llms) — Explains Ramp's multi-stage judge pipeline for comparing candidate code patches with engineer-reviewed references; it reports judge agreement alongside a human review check. `Article` · `Free to read`
 
-## Human Evaluation
-
-Resources on rubric design, annotation workflows, evaluator training, quality
-control, and agreement.
-
-_Resources will be added here._
-
 ## Agent Evaluation
 
 Resources for evaluating systems that plan, use tools, interact with
@@ -139,13 +130,6 @@ environments used to train and evaluate language model agents.
 - [RL Environments: Tutorial & Examples](https://www.patronus.ai/guide-to-rl-environments) — An introductory guide to environment components with a LangGraph chatbot example; its training demo updates prompts from reward signals rather than model weights. `Tutorial` · `Free to read`
 <!-- markdownlint-disable-next-line MD013 -->
 - [The Ultimate Guide to RL Environments: Building and Scaling Them in the LLM Era](https://huggingface.co/spaces/AdithyaSK/rl-environments-guide#introduction) — A Hugging Face guide comparing environment frameworks, reward design, and scaling approaches for LLM training; it notes that framework APIs and ecosystem maturity are changing quickly. `Guide` · `Free to read`
-
-## RAG Evaluation
-
-Resources for evaluating retrieval-augmented generation, including retrieval
-quality, grounding, attribution, and answer quality.
-
-_Resources will be added here._
 
 ## Safety and Red Teaming
 
