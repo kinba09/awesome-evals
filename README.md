@@ -28,7 +28,7 @@ benchmarking, agent, reinforcement learning, and post-training terminology.
 - [RAG Evaluation](#rag-evaluation)
 - [Safety and Red Teaming](#safety-and-red-teaming)
 - [Evaluation Frameworks and Tools](#evaluation-frameworks-and-tools)
-- [Papers and Surveys](#papers-and-surveys)
+- [Research Collections](#research-collections)
 - [Courses, Talks, and Guides](#courses-talks-and-guides)
 - [Company Blogs and Case Studies](#company-blogs-and-case-studies)
 - [Contributing](#contributing)
@@ -90,7 +90,8 @@ comparing model performance.
 Research and tools for using language models as evaluators, including guidance
 on calibration, bias, and limitations.
 
-_Resources will be added here._
+<!-- markdownlint-disable-next-line MD013 -->
+- [Building LLM Judges to Judge LLMs](https://builders.ramp.com/post/building-llm-judges-to-judge-llms) — Explains Ramp's multi-stage judge pipeline for comparing candidate code patches with engineer-reviewed references; it reports judge agreement alongside a human review check. `Article` · `Free to read`
 
 ## Human Evaluation
 
@@ -135,9 +136,9 @@ Resources on building, comparing, and scaling reinforcement learning
 environments used to train and evaluate language model agents.
 
 <!-- markdownlint-disable-next-line MD013 -->
-- [The Ultimate Guide to RL Environments: Building and Scaling Them in the LLM Era](https://huggingface.co/spaces/AdithyaSK/rl-environments-guide#introduction) — A Hugging Face guide comparing environment frameworks, reward design, and scaling approaches for LLM training; it notes that framework APIs and ecosystem maturity are changing quickly. `Guide` · `Free to read`
-<!-- markdownlint-disable-next-line MD013 -->
 - [RL Environments: Tutorial & Examples](https://www.patronus.ai/guide-to-rl-environments) — An introductory guide to environment components with a LangGraph chatbot example; its training demo updates prompts from reward signals rather than model weights. `Tutorial` · `Free to read`
+<!-- markdownlint-disable-next-line MD013 -->
+- [The Ultimate Guide to RL Environments: Building and Scaling Them in the LLM Era](https://huggingface.co/spaces/AdithyaSK/rl-environments-guide#introduction) — A Hugging Face guide comparing environment frameworks, reward design, and scaling approaches for LLM training; it notes that framework APIs and ecosystem maturity are changing quickly. `Guide` · `Free to read`
 
 ## RAG Evaluation
 
@@ -151,7 +152,8 @@ _Resources will be added here._
 Resources for testing harmful behavior, misuse resistance, robustness,
 security, and other safety properties.
 
-_Resources will be added here._
+<!-- markdownlint-disable-next-line MD013 -->
+- [Building Strong Safety Evaluations](https://www.anthropic.com/research/building-strong-safety-evaluations) — Recommendations for safety eval design, validity, generalization, preregistration, safe execution, and transparent reporting, illustrated with Anthropic examples. `Research guide` · `Free to read`
 
 ## Evaluation Frameworks and Tools
 
@@ -163,10 +165,10 @@ evaluation workflows.
   ready-to-use metrics, component and end-to-end evaluations, and local
   execution. `Framework` · `Apache-2.0`
 
-## Papers and Surveys
+## Research Collections
 
-Research papers and surveys that provide useful findings, methods, taxonomies,
-or evidence for AI evaluation.
+Research indexes and collections of studies covering AI evaluation methods,
+findings, and evidence.
 
 <!-- markdownlint-disable-next-line MD013 -->
 - [METR Research](https://metr.org/research/) — A research index from the nonprofit METR covering autonomous capability evaluations, long-horizon tasks, AI R&D benchmarks, evaluation integrity, and frontier AI safety. `Research index` · `Free to read`
@@ -194,11 +196,7 @@ evaluation methods, infrastructure, and lessons from their own systems.
 <!-- markdownlint-disable-next-line MD013 -->
 - [Scaling Model Evaluation at Pinterest with Ray (Part 4)](https://medium.com/pinterest-engineering/scaling-model-evaluation-at-pinterest-with-ray-part-4-4a96cd12cc11) — A production case study on combining Ray and Spark to compute recommender-system metrics alongside inference, reporting up to 32% lower end-to-end evaluation time. `Engineering article` · `Free to read`
 <!-- markdownlint-disable-next-line MD013 -->
-- [Building LLM Judges to Judge LLMs](https://builders.ramp.com/post/building-llm-judges-to-judge-llms) — Explains Ramp's multi-stage judge pipeline for comparing candidate code patches with engineer-reviewed references; it reports judge agreement alongside a human review check. `Article` · `Free to read`
-<!-- markdownlint-disable-next-line MD013 -->
 - [How Uber Evals 1 Million Agent Skill Invocations a Month](https://www.uber.com/us/en/blog/optimizing-ubers-agent-skills/) — A production account of evaluating agent skills with golden cases, real prompts, trajectory grading, author-judged examples, isolated environments, and ablation tests. `Engineering article` · `Free to read`
-<!-- markdownlint-disable-next-line MD013 -->
-- [Building Strong Safety Evaluations](https://www.anthropic.com/research/building-strong-safety-evaluations) — Recommendations for safety eval design, validity, generalization, preregistration, safe execution, and transparent reporting, illustrated with Anthropic examples. `Research guide` · `Free to read`
 
 ## Contributing
 
