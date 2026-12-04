@@ -54,6 +54,8 @@ systems, and interpreting results.
 
 <!-- markdownlint-disable-next-line MD013 -->
 - [A Comprehensive Guide to LLM Evaluations](https://caylent.com/blog/a-comprehensive-guide-to-llm-evaluations) — A vendor-authored overview of reference-based, programmatic, human, and model-based evaluation, with guidance on judge calibration and continuous regression testing. `Article` · `Free to read`
+<!-- markdownlint-disable-next-line MD013 -->
+- [Stanford CS329Z: Evaluation Fundamentals and Benchmark Design](https://web.stanford.edu/class/cs329z/slides/lecture13.pdf) — Lecture slides introducing agent evaluation and benchmark design, with examples across coding, web, and interactive tasks. `Slides` · `Free to read`
 
 ## Metrics
 
