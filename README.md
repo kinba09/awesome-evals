@@ -146,6 +146,8 @@ security, and other safety properties.
 Maintained frameworks, libraries, and utilities that support repeatable AI
 evaluation workflows.
 
+- [agentest](https://github.com/srpadmanabhuni/agentest) — pytest for AI Agents:
+  offline tests of what your agent's tool calls and traces did. `Framework` · `Apache-2.0`
 - [DeepEval](https://deepeval.com/docs/introduction) — An open-source Python
   framework for LLM application evaluation with unit-test-style assertions,
   ready-to-use metrics, component and end-to-end evaluations, and local
