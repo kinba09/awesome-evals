@@ -114,6 +114,8 @@ environments, or complete multi-step tasks.
 - [Building Closed-Loop Evals for a Multimodal Agent at Scale](https://www.youtube.com/watch?v=31GUkCBD-Uc) — A talk by Uber engineers on designing evaluations for a multimodal food-enhancement agent, including practical pitfalls and lessons learned. `Video` · `Free to watch`
 <!-- markdownlint-disable-next-line MD013 -->
 - [Stanford CS329A: Agentic Evaluations and Long-Horizon Tasks](https://www.youtube.com/watch?v=8JAqLnTaZu4) — A Stanford lecture covering METR task horizons, GDPval, DeepScholar-Bench, and recurring long-horizon agent failure modes. `Video` · `Free to watch`
+<!-- markdownlint-disable-next-line MD013 -->
+- [Step-level comparison of two n8n missions](https://github.com/neomundi-io/n8n-nodes-neomundi/blob/f6fb7e6b9d3621b271d114a2583435dce0dba342/examples/02_mission_passes.json) — Import a fixed-input workflow to locate a change in reported token usage across matching agent steps. `Worked example` · `MIT`
 
 ## Voice Evaluation
 
